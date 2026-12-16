@@ -2,27 +2,23 @@
 
 This project combines **TherA** and **Wan VACE** to generate thermal-infrared (IR) videos from RGB images and videos.
 
-RGB video:
+### RGB video:
 
-![image-20261216221325151](C:\Users\lenovo\AppData\Roaming\Typora\typora-user-images\image-20261216221325151.png)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/37445c2a-303a-4d33-9547-a943f067ee4f" />
 
-Ground true ir Video:
+### 1.wan2.1 1b:
 
-![frame2_end_560x320](F:\GraduucateProgrames\Uppsala courses\Contemporary methods in image analysis\task3\frame2_end_560x320.png)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/0e77657a-76a9-4b5a-9560-6e24e029190d" />
 
-Converted thermal video:
+### 2.wan2.1 14b:
 
-wan2.1 1b:
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6eb6d96d-ac9f-4296-9557-fdf25110f129" />
 
-![image-20261216221442247](C:\Users\lenovo\AppData\Roaming\Typora\typora-user-images\image-20261216221442247.png)
+### 3.Happy wan:
 
-wan2.1 14b:
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e9c55f58-9426-4509-a2f3-9c4c195adf14" />
 
-![image-20261216221636046](C:\Users\lenovo\AppData\Roaming\Typora\typora-user-images\image-20261216221636046.png)
 
-Happy wan:
-
-![image-20261216221659189](C:\Users\lenovo\AppData\Roaming\Typora\typora-user-images\image-20261216221659189.png)
 
 ## Workflow
 
